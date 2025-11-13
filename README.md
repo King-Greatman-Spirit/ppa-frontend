@@ -46,7 +46,6 @@ The platform was built to showcase PPA’s products, services, and technical exp
 
 | Category | Technology |
 |-----------|-------------|
-| **Backend** | Django (Python) |
 | **Frontend** | HTML5, CSS3, Bootstrap, Vanilla JS, jQuery |
 | **Version Control** | Git & GitHub |
 | **Deployment Environment** | Linux VPS |
