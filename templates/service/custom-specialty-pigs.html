@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="en">
+<head>
+<!-- Site Title-->
+<title>PPA | Service: CUSTOM </title>
+<meta name="keywords" content="pipeline pigs, pipeline pigging, pigging accessories, foam pigs, SOLID CAST PIGS, bidirectional mandrel pigs, pig launchers, pig receivers, pig tracking, pig manufacturing, pipeline cleaning, pigging products Nigeria, oil and gas equipment, pigging solutions, pigging services, pigging tools, pig manufacturing company in Nigeria, PPA Nigeria, pipeline maintenance, oil and gas services, process industries, pigging experts, pigging innovation, pigging accessories Nigeria" />
+
+<meta name="author" content="King Greatman Spirit" />
+<meta name="robots" content="index, follow" />
+
+<meta name="description" content="Pipeline Pigs and Accessories Limited (PPA) is an indigenous Nigerian company and West Africa’s first pig manufacturing company, established in 2002. PPA specializes in the design, engineering, and manufacture of high-quality pipeline pigs and accessories for local and international oil and gas industries. Our commitment to quality, safety, and customer satisfaction makes us a trusted leader in innovative pigging solutions and pipeline maintenance." />
+
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="utf-8">
+
+<!-- Favicon -->
+<link rel="icon" href="../images/logo/ppa.ico" type="image/x-icon">
+
+<!-- Font Awesome 6.5.0 CSS Library - Provides modern social media icons and symbols -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Google fonts  -->
+<link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Roboto+Mono:300,400,500,700">
+
+<!-- Stylesheets-->
+ <!-- ========== Stylesheets ========== -->
+<link rel="stylesheet" href="../css/bootstrap.css">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/gmap.css">
+
+<!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+<style>
+  /* ✅ Carousel container relative positioning to place navs properly */
+  .owl-carousel {
+    position: relative;
+  }
+
+  /* ✅ Owl Carousel default nav buttons styling and positioning */
+  .owl-carousel .owl-nav button.owl-prev,
+  .owl-carousel .owl-nav button.owl-next {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-40%);
+    z-index: 10;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #009140; /* Dark blue background with transparency */
+    color: #fff;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 1s ease;
+  }
+
+  /* ✅ Left button positioning */
+  .owl-carousel .owl-nav button.owl-prev {
+    left: -25px; /* move left outside container slightly */
+  }
+
+  /* ✅ Right button positioning */
+  .owl-carousel .owl-nav button.owl-next {
+    right: -25px; /* move right outside container slightly */
+  }
+
+  /* ✅ Hover effect for nav buttons */
+  .owl-carousel .owl-nav button.owl-prev:hover,
+  .owl-carousel .owl-nav button.owl-next:hover {
+    background-color: #f5a63f; /* Change to brand orange on hover */
+  }
+
+  /* ✅ Hide focus outlines on nav buttons */
+  .owl-carousel .owl-nav button.owl-prev:focus,
+  .owl-carousel .owl-nav button.owl-next:focus {
+    outline: none;
+  }
+
+/* CSS Styling for About Us */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 550px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  background: white;
+}
+
+.carousel-wrapper {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.carousel-slide {
+  width: 33.333%;
+  height: 100%; 
+  position: relative;
+  /* flex: 0 0 100%; */
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  /* background: rgba(0, 0, 0, 0.7); */
+  background: #00005b;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 28px;
+  z-index: 10;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-arrow:hover {
+  /* background: rgba(0, 0, 0, 0.9); */
+  background: #f5a63f;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.nav-arrow.prev {
+  left: 15px;
+}
+
+.nav-arrow.next {
+  right: 15px;
+}
+
+.carousel-indicators {
+  position: absolute;
+  bottom: 20px;
+  left: 35%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.indicator.active {
+  background: rgba(255, 255, 255, 1);
+  transform: scale(1.2);
+}
+
+.carousel-container:hover .carousel-wrapper {
+  animation-play-state: paused;
+}
+
+/* Pause indicator */
+.pause-overlay {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  /* background: #f5a63f;
+  color: #00005b; */
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-container:hover .pause-overlay {
+  opacity: 1;
+}
+</style>
+
+</head>
+<body>
+<div class="page">
+
+<!-- Page Loader Begins-->
+<div class="preloader" id="page-loader">
+</div>
+<!--End of Page Loader-->
+
+<!-- Page Header -->
+<header class="page-header section">
+  <!-- RD Navbar-->
+  <div class="rd-navbar-wrap">
+    <nav class="rd-navbar" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static" data-xl-layout="rd-navbar-static" data-xxl-layout="rd-navbar-static" data-sm-device-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-device-layout="rd-navbar-static" data-xl-device-layout="rd-navbar-static" data-xxl-device-layout="rd-navbar-static" data-lg-stick-up-offset="138px" data-xl-stick-up-offset="138px" data-xxl-stick-up-offset="138px" data-md-stick-up="true" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
+      <div class="rd-navbar-aside-outer">
+        <div class="rd-navbar-aside">
+          <!-- RD Navbar Panel -->
+          <div class="rd-navbar-panel">
+            <button class="rd-navbar-toggle" data-rd-navbar-toggle=".rd-navbar-nav-wrap"></button>
+            <!-- RD Navbar Brand-->
+            <div class="rd-navbar-brand">
+              <a class="brand" href="../index.html">
+                <div class="brand__name">
+                  <img 
+                    src="../images/logo/PPA_LOGO_NEW.jpg" 
+                    alt="PPA Logo" 
+                    style="height:70px;"
+                   />
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- RD Navbar Content-->
+          <div class="rd-navbar-content-outer">
+            <div class="rd-navbar-content__toggle rd-navbar-static--hidden" data-rd-navbar-toggle=".rd-navbar-content"><span></span></div>
+            <div class="rd-navbar-content">
+              <ul class="rd-navbar-items-list"> 
+                <li>
+                  <div class="unit unit-spacing-sm flex-row align-items-center">
+                    <div class="unit-left"><span class="icon my-ico icon-primary fl-bigmug-line-trophy55"></span></div>
+                    <div class="unit-body">
+                      <p>Number #1 Market <br> Leader <span class="icon-primary">In West Africa</span> </p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="unit unit-spacing-sm flex-row align-items-center">
+                    <div class="unit-left"><span class="icon my-ico icon-primary fl-bigmug-line-circular220"></span></div>
+                    <div class="unit-body">
+                      <p>Certified <br> ISO <span class="icon-primary">9001:2015</span></p>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+              <div class="rd-navbar-content__item">
+                <a class="button button-xs button-light" href="../enquiry/index.html">Get a quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="rd-navbar-main-outer">
+        <div class="rd-navbar-main">
+          <!-- RD Navbar Nav -->
+          <div class="rd-navbar-nav-wrap">
+            <!-- RD Navbar Search-->
+            <ul class="rd-navbar-nav">
+              <li class="rd-nav-item active">
+                <a class="rd-nav-link active" href="../index.html">Home</a>
+              </li>
+              <li class="rd-nav-item">
+                <a class="rd-nav-link" href="../company/index.html">About Us</a>
+              </li>
+              <li class="rd-nav-item">
+                <a class="rd-nav-link">Pipeline Pigs</a>
+                <ul class="rd-menu rd-navbar-dropdown">
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="foam-pigs.html">FOAM PIGS</a>
+                    </li>
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="bidirectional-mandrel-pigs.html">BIDIRECTIONAL MANDREL PIGS</a>
+                    </li>
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="cup-mandrel-pigs.html">CUP MANDREL PIGS</a>
+                    </li>
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="solid-cast-pigs.html">SOLID CAST PIGS</a>
+                    </li>
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="custom-specialty-pigs.html">Custom/Specialty PIGS</a>
+                    </li>
+                    <li class="rd-dropdown-item">
+                      <a class="rd-dropdown-link" href="replacement-parts.html">Replacement Parts</a>
+                    </li>
+                </ul>
+              </li>
+              <li class="rd-nav-item">
+                <a class="rd-nav-link" href="../blog/index.html">News & Media</a>
+              </li>
+              <li class="rd-nav-item">
+                <a class="rd-nav-link" href="../faq/index.html">FAQS</a>
+              </li>
+              <li class="rd-nav-item">
+                <a class="rd-nav-link" href="../enquiry/index.html">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- End of Page Header -->
+
+<!-- Page-->
+<div class="">
+
+<!-- Breadcrumbs-->
+<section class="breadcrumbs-custom bg-image" style="background-image: url('../images/slider/1.png');">
+  <div class="container">
+    <h2 class="breadcrumbs-custom__title text-white">Custom/Specialty Pigs </h2>
+    <ul class="breadcrumbs-custom__path" style="font-weight: bolder;">
+      <li><a href="../index.html" style="color: #009140;">Home</a></li>
+      <li class="text-white">Custom/Specialty Pigs </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Single Service Section-->
+<section class="section section-lg bg-default">
+  <div class="container">
+    <div class="layout-horizontal layout-horizontal_1">
+      <div class="layout-horizontal__aside">
+        <div class="slick-slider-vertical slick-slider-vertical_sm">
+
+          <!-- MAIN CAROUSEL (Big Image - shows 1 at a time) -->
+          <div class="slick-slider carousel-parent" 
+              id="parent-carousel" 
+              data-loop="true" 
+              data-dots="false" 
+              data-swipe="true" 
+              data-items="1" 
+              data-child="#child-carousel" 
+              data-for="#child-carousel">
+
+            <div class="item">
+              <div class="slick-image">
+                <div class="product-preview">
+                  <img src="../images/service_process/foamdisc.jpeg" 
+                      alt="Foam Disc" width="226" height="284"/>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="slick-image">
+                <div class="product-preview">
+                  <img src="../images/service_process/first_9DQtgvx.png" 
+                      alt="Custom Specialty" width="226" height="284"/>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <!-- End Parent Carousel -->
+
+          <!-- THUMBNAIL CAROUSEL (Small thumbs - shows 3 at a time, clickable) -->
+          <div class="slick-slider carousel-child" 
+              id="child-carousel" 
+              data-for="#parent-carousel" 
+              data-arrows="true" 
+              data-loop="true" 
+              data-dots="false" 
+              data-swipe="true" 
+              data-items="3" 
+              data-xs-items="3" 
+              data-sm-items="3" 
+              data-md-items="3" 
+              data-lg-items="3" 
+              data-xl-items="3" 
+              data-slide-to-scroll="1" 
+              data-vertical="false" 
+              data-xs-vertical="false" 
+              data-sm-vertical="true" 
+              data-md-vertical="true" 
+              data-lg-vertical="true" 
+              data-center-mode="true">
+
+            <div class="item">
+              <div class="slick-image">
+                <div class="product-preview">
+                  <img src="../images/service_process/foamdisc.jpeg" 
+                      alt="Foam Disc" width="226" height="284"/>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="slick-image">
+                <div class="product-preview">
+                  <img src="../images/service_process/first_9DQtgvx.png" 
+                      alt="Custom Specialty" width="226" height="284"/>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <!-- End Child Carousel -->
+
+        </div>
+      </div>
+
+      <div class="layout-horizontal__main">
+        <article class="single-product">
+          <div class="single-product__header">
+            <h3 class="single-product__title" style="color: #009140;">Custom/Specialty Pigs</h3>
+            <!-- <p class="single-product__price"><sup>$</sup><span>137</span><sup>00</sup></p> -->
+          </div>
+          <div class="single-product__main">
+            <!-- Tabs-->
+            <div class="tabs-custom tabs-horizontal tabs-line">
+              <!-- Nav tabs-->
+              <ul class="nav nav-tabs">
+                <li class="active">
+                  <a href="#tabs-product-1" data-bs-toggle="tab">Description</a>
+                </li>
+                <!-- <li>
+                  <a href="#tabs-product-2" data-bs-toggle="tab">Details</a>
+                </li> -->
+              </ul>
+              <div class="tab-content">
+                <div class="tab-pane fade show active" id="tabs-product-1">
+                  <p style=" color: black;">
+                    We build pipeline pigs varying in design and tailored to meet specific challenges 
+                    within diverse pipeline environments. This is achieved by evolving needed custom 
+                    solution to match requirement of specific pipeline profile details, and characteristics 
+                    so that pipeline operators can achieve their specific pigging objectives. Our pigs can 
+                    be customized correctly to navigate through complex pipeline routes, including bends, 
+                    valves, and diameter changes.
+                  </p>
+                </div>
+                <div class="tab-pane fade" id="tabs-product-2">
+                </div>
+              </div>
+            </div>
+            <div class="group group-buttons group-middle">
+              <a class="button button-darker" href="../enquiry/index.html">Let's Talk</a>
+              <p style="color: black;">or</p>
+              <a class="button button-primary" href="../company/index.html">Discover Our Story</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Of Single Service Section-->
+
+</div>
+<!-- END Of Page -->
+
+<!-- Footer Section -->
+<footer class="section footer-modern parallax-container bg-gray-dark">
+  <div class="parallax-content">
+    <div class="footer-modern__inner">
+    <div class="container">
+      <div class="row justify-content-sm-center row-90">
+      <!-- Head Office Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <!-- Box decorated-->
+        <article class="box-decorated">
+        <h3 class="box-decorated__title feet">
+          <i class="fa-solid fa-building"></i> 
+          Head Office
+        </h3>
+        <dl class="list-terms-inline">
+          <dt style="font-weight: bolder;">Address </dt>
+          <dd>
+            149 Trans-Amadi Industrial Layout, Port Harcourt, Rivers State, Nigeria.
+          </dd>
+        </dl>
+        <dl class="list-terms-inline">
+          <dt style="font-weight: bolder;">Phone </dt>
+          <dd>+2347030164375</dd>
+        </dl>
+        <dl class="list-terms-inline">
+          <dt style="font-weight: bolder;">Postal Code </dt>
+          <dd>500102</dd>
+        </dl>
+        </article>
+      </div>
+      <!-- End Of Head Office Div  -->
+
+      <!--  Factory Office Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <!-- Box decorated-->
+        <article class="box-decorated">
+        <h3 class="box-decorated__title feet">
+          <i class="fa-solid fa-building"></i> 
+            Factory Office
+        </h3>
+          <dl class="list-terms-inline">
+            <dt style="font-weight: bolder;">Address </dt>
+            <dd>Naze-Egbu Road, Egbu, Owerri North L.G.A, Imo State, Nigeria. </dd>
+          </dl>
+          <dl class="list-terms-inline">
+            <dt style="font-weight: bolder;">Phone </dt>
+            <dd> +234 (803) 548 -0022, +234 (810) 454-0849, +234 (703) 414-1741 </dd>
+          </dl>
+        </article>
+      </div>
+      <!-- End Of Owerri Office Div  -->
+
+      <!-- Send Message Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <!-- Box decorated-->
+        <article class="box-decorated">
+        <h3 class="box-decorated__title feet" style="padding: 0 5px;">
+          <i class="fa-solid fa-envelope"></i>
+          Send Message
+        </h3>
+        <dl class="list-terms-inline">
+          <dt style="font-weight: bolder;">Sales department</dt>
+          <dd>
+            <a href="mailto:sales@piggingproducts.com">sales@piggingproducts.com </a>
+          </dd>
+        </dl>
+        <dl class="list-terms-inline">
+          <dt style="font-weight: bolder;">Website</dt>
+          <dd>
+            <a href="https://www.piggingproducts.com" target="_blank" rel="noopener noreferrer">
+              https://www.piggingproducts.com
+            </a>
+          </dd>
+        </dl>
+        </article>
+      </div>
+      <!-- End Of Send Message Div  -->
+
+      <!-- Footer Logoe Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <a class="brand" href="../index.html">
+          <div class="brand__name">
+            <!-- <img src="{{ company_links.logo.url }}" alt="PPA Footer Logo Logo" width="350" height="100"/> -->
+            <img src="../images/slider/iso.png" alt="PPA ISO Image" width="350" height="250"/>
+          </div>
+        </a>
+      </div>
+      <!-- End Of Footer Logo Div  -->
+
+      <!-- Newsletter Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <article class="box-decorated">
+        <h3 class="feet">
+          <i class="fa-solid fa-link"></i>
+          Useful Links
+        </h3>
+        <ul class="list-nav" style="font-size: 1.2rem">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../blog/index.html">Blog</a>
+        </li>
+        <li><a href="../company/index.html">About</a>
+        </li>
+        <li><a href="../enquiry/index.html">Contact</a>
+        </li>
+        <li><a href="../faq/index.html">FAQS</a>
+        </li>
+        </ul>
+      </article>
+      </div>
+      <!-- End Of Newsletter Div  -->
+
+      <!-- Suscribe Now Div  -->
+      <div class="col-sm-10 col-md-6 col-lg-4">
+        <article class="box-decorated">
+        <h3 class="feet" style="font-family: sans-serif; font-size: 32px;">Subscribe Now</h3>
+        <!-- RD Mailform-->
+        <form class="rd-mailform rd-mailform_sm rd-mailform_inline" data-form-output="form-output-global"
+          data-form-type="subscribe" method="post" action="bat/rd-mailform.php">
+          <div class="form-wrap">
+            <input class="form-input" id="footer-form-subscribe-email" type="email" name="email"
+              data-constraints="@Email @Required">
+            <label class="form-label" for="footer-form-subscribe-email" style="font-family: sans-serif;">Enter Your E-mail</label>
+          </div>
+          <button class="button button-secondary" type="submit">Send</button>
+        </form>
+        </article>
+      </div>
+      <!-- End Of Suscribe Now Div  -->
+
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="container text-center">
+      <div class="row row-20">
+        <div class="col-md-8 text-md-start">
+          <!-- Rights-->
+          <p class="rights text-center"><span>Copyright © 2025
+            <a href="https://www.piggingproducts.com" style="color: #ffffff; font-weight: bold;">
+              Pipeline Pigs and Accessories (PPA) Limited
+              </a>
+              | All rights reserved.
+            </p>
+        </div>
+        <!-- Social Media Icons -->
+        <div class="col-md-4 text-md-center">
+          <div class="custom-social-container">
+              <!-- <p class="custom-follow-text">Follow Us</p> -->
+              <ul class="custom-social-list">
+                <li>
+                    <a class="custom-social-icon custom-social-x"
+                       href="https://x.com/ppalimited"
+                       title="Follow us on X"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="custom-social-icon custom-social-facebook"
+                       href="https://www.facebook.com/ppalimited123"
+                       title="Like us on Facebook"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="custom-social-icon custom-social-instagram"
+                       href="https://www.instagram.com/ppalimited/"
+                       title="Follow us on Instagram"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="custom-social-icon custom-social-linkedin"
+                       href="https://www.linkedin.com/company/ppalimited/"
+                       title="Connect on LinkedIn"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="custom-social-icon custom-social-youtube"
+                       href="https://www.youtube.com/@pipelinepigsandaccessoriesltd"
+                       title="Subscribe on YouTube"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="custom-social-icon custom-social-whatsapp"
+                       href="https://wa.me/2348104540849"
+                       title="Chat on WhatsApp"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </li>
+              </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</footer>
+<!-- END Of Footer Section -->
+
+</div>
+<!--end sitewraper-->
+
+<!-- Global Mailform Output-->
+<div class="snackbars" id="form-output-global"></div>
+
+<!-- ========== Js Files ========== -->
+
+<!-- jQuery (Make sure it's before Owl Carousel) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- Javascript for Clients Section -->
+<script>
+  $(document).ready(function(){
+    if ($.fn.owlCarousel) {
+
+      // Initialize Owl Carousel for Clients
+      var clientCarousel = $("#clients-carousel").owlCarousel({
+          items: 4,
+          loop: true,
+          margin: 30,
+          autoplay: true,
+          autoplayTimeout: 5000, // Auto slide every 5s
+          autoWidth: false,  // <— This stops it from adding inline widths
+          autoplayHoverPause: true, // Pause on hover
+          nav: true, // Enable navigation arrows
+          dots: true, // Enable dots/pagination
+          dotsEach: true, // Show dots for each item
+          responsive: {
+              0: { items: 1 },     // Mobile
+              576: { items: 2 },   // Small tablets
+              768: { items: 3 },   // Tablets
+              992: { items: 4 }    // Desktops
+          },
+          navText: [
+              '<span class="owl-arrow owl-arrow-prev">&#10094;</span>', // Left Arrow
+              '<span class="owl-arrow owl-arrow-next">&#10095;</span>'  // Right Arrow
+          ]
+      });
+
+      // Append navigation buttons manually to the container
+      $(".owl-outer-navigation").append($(".owl-nav"));
+    } else {
+        console.error("Owl Carousel script is missing or not loaded properly.");
+    }
+  });
+</script>
+
+<!-- Owl Carousel Custom Navigation Script: Connects external nav buttons to the carousel -->
+<script>
+  $(document).ready(function(){
+    if ($.fn.owlCarousel) {
+
+      // Initialize Owl Carousel on the correct element
+      $('.owl-carousel').each(function() {
+        var $carousel = $(this);
+
+        // Read the data-owl attribute for configuration, or fallback to defaults
+        var options = $carousel.data('owl') || {};
+
+        $carousel.owlCarousel(options);
+      });
+
+    } else {
+      console.error("Owl Carousel script is missing or not loaded properly.");
+    }
+  });
+</script>
+
+<script>
+  window.addEventListener("load", () => {
+    // Prevent duplicate runs
+    if (window.countersInitialized) return;
+    window.countersInitialized = true;
+
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200; // lower = faster
+
+    counters.forEach(counter => {
+      const target = +counter.textContent.replace(/\D/g, ''); // get only digits
+      counter.textContent = '0'; // reset
+
+      const updateCount = () => {
+        const current = +counter.textContent;
+        const increment = target / speed;
+
+        if (current < target) {
+          counter.textContent = Math.ceil(current + increment);
+          requestAnimationFrame(updateCount);
+        } else {
+          counter.textContent = target.toLocaleString() + '+';
+        }
+      };
+
+      updateCount();
+    });
+  });
+</script>
+
+<!-- JavaScript for About Us Section-->
+<script>
+  class Carousel {
+      constructor(container) {
+          this.container = container;
+          this.wrapper = container.querySelector('#carouselWrapper');
+          this.slides = container.querySelectorAll('.carousel-slide');
+          this.indicators = container.querySelectorAll('.indicator');
+          this.prevBtn = container.querySelector('#prevBtn');
+          this.nextBtn = container.querySelector('#nextBtn');
+
+          this.currentSlide = 0;
+          this.totalSlides = this.slides.length;
+          this.autoSlideInterval = null;
+          this.isPaused = false;
+
+          this.init();
+      }
+
+      init() {
+          this.setupEventListeners();
+          this.startAutoSlide();
+          this.updateIndicators();
+      }
+
+      setupEventListeners() {
+          // Navigation buttons
+          this.prevBtn.addEventListener('click', () => this.goToPrevSlide());
+          this.nextBtn.addEventListener('click', () => this.goToNextSlide());
+
+          // Indicator dots
+          this.indicators.forEach((indicator, index) => {
+              indicator.addEventListener('click', () => this.goToSlide(index));
+          });
+
+          // Pause on hover
+          this.container.addEventListener('mouseenter', () => this.pauseAutoSlide());
+          this.container.addEventListener('mouseleave', () => this.resumeAutoSlide());
+
+          // Keyboard navigation
+          document.addEventListener('keydown', (e) => {
+              if (e.key === 'ArrowLeft') this.goToPrevSlide();
+              if (e.key === 'ArrowRight') this.goToNextSlide();
+          });
+      }
+
+      goToSlide(slideIndex) {
+          this.currentSlide = slideIndex;
+          const translateX = -slideIndex * (100 / this.totalSlides);
+          this.wrapper.style.transform = `translateX(${translateX}%)`;
+          // const translateX = -slideIndex * 100;
+          // this.wrapper.style.transform = `translateX(${translateX}%)`;
+          this.updateIndicators();
+      }
+
+      goToNextSlide() {
+          this.currentSlide = (this.currentSlide + 1) % this.totalSlides;
+          this.goToSlide(this.currentSlide);
+      }
+
+      goToPrevSlide() {
+          this.currentSlide = (this.currentSlide - 1 + this.totalSlides) % this.totalSlides;
+          this.goToSlide(this.currentSlide);
+      }
+
+      updateIndicators() {
+          this.indicators.forEach((indicator, index) => {
+              indicator.classList.toggle('active', index === this.currentSlide);
+          });
+      }
+
+      startAutoSlide() {
+          this.autoSlideInterval = setInterval(() => {
+              if (!this.isPaused) {
+                  this.goToNextSlide();
+              }
+          }, 3000);
+      }
+
+      pauseAutoSlide() {
+          this.isPaused = true;
+      }
+
+      resumeAutoSlide() {
+          this.isPaused = false;
+      }
+
+      stopAutoSlide() {
+          if (this.autoSlideInterval) {
+              clearInterval(this.autoSlideInterval);
+              this.autoSlideInterval = null;
+          }
+      }
+  }
+
+  // Initialize carousel when DOM is ready
+  document.addEventListener('DOMContentLoaded', () => {
+      const carouselContainer = document.getElementById('carousel');
+      new Carousel(carouselContainer);
+  });
+</script>
+
+<!-- BGT Map Switcher Script -->
+<script>
+  (function(){
+    const main = document.getElementById('bgt-map-primary');
+    if (!main) return;
+    document.querySelectorAll('.bgt-map-gallery img').forEach(img => {
+      img.addEventListener('click', () => {
+        main.src = img.src;
+      });
+    });
+  })();
+</script>
+<!-- End BGT Map Switcher Script -->
+
+<script src="../js/core.min.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>
+
