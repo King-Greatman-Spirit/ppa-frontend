@@ -67,7 +67,7 @@ ol {
 
 ul li,
 ol li {
-	display: inline-block;
+	/* display: inline-block; */
 }
 
 dl {
